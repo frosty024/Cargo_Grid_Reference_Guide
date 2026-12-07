@@ -2,7 +2,7 @@
 
 A summary sheet of existing Cargo Grids for Star Citizen ships and freight elevators...
 
-This is a fork of Erec's work. All credit goes to Erec for his original work!
+This is a fork of Erec's work. Full credit goes to Erec for designing the original sheets, diagrams, and templates.
 
 My latest update is available here:<br>
 https://github.com/frosty024/Cargo_Grid_Reference_Guide/releases
